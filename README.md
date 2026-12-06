@@ -41,10 +41,6 @@ The assignment consists of 11 questions covering:
 - Filtering film titles using the LIKE operator.
 - Performing basic database and table management operations.
 
-## Files Included
-
-- `SQL_Assignment.docx` – Assignment questions and SQL solutions.
-- `SQL_Assignment.pdf` – PDF version of the completed assignment (if uploaded).
 
 ## How to Use
 
